@@ -1,0 +1,30 @@
+{
+  "default": {
+    "name": "NOVUX Closure",
+    "sku": "Unregistered",
+    "family": "NOVUX FOSC",
+    "description": "No product record found for this QR. Default NOVUX build is used.",
+    "details": {},
+    "expected": { "latches": 10, "trays": 8, "snaps": 2 }
+  },
+  "types": {
+    "04": {
+      "family": "NOVUX CSC150 HD",
+      "variant": "CSC150 HD192",
+      "fiber_capacity": 192,
+      "part_number": "CSC5-H5A1A1BE000",
+      "description": "NOVUX CSC150 Compact Fiber Closure High Dense 192, 24F trays with island, splice only, no adapters, no splitters, no mounting bracket, black",
+      "expected": { "latches": 10, "trays": 8, "snaps": 2 }
+    }
+  },
+  "items": {
+    "NOVUX-DEMO-001": {
+      "name": "NOVUX Fiber Optic Splice Closure",
+      "sku": "NOVUX-DEMO-001",
+      "family": "NOVUX FOSC",
+      "description": "Demo product for testing.",
+      "details": {},
+      "expected": { "latches": 10, "trays": 8, "snaps": 2 }
+    }
+  }
+}

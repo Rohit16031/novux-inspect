@@ -1,0 +1,49 @@
+{
+  "conf": 0.35,
+  "imgsz": 1280,
+  "steps": [
+    {
+      "id": "latches",
+      "title": "Latches",
+      "icon": "lock",
+      "hint": "Closure closed. Side view with all latches visible in one photo.",
+      "model": "latchesbest.pt",
+      "count_label": "latch_closed",
+      "expected_key": "latches"
+    },
+    {
+      "id": "trays",
+      "title": "Tray Count",
+      "icon": "layers",
+      "hint": "Closure open. Straight front view of the full tray stack.",
+      "model": "tray_count.pt",
+      "count_label": "item",
+      "expected_key": "trays"
+    },
+    {
+      "id": "snap_gel",
+      "title": "Snap & Gel",
+      "icon": "seal",
+      "hint": "Closure open. Top-down view of the base: snaps, gel block and seal visible.",
+      "model": "snap_gel.pt",
+      "count_label": "yellow_snap",
+      "expected_key": "snaps",
+      "required_labels": [
+        "gel_block_present",
+        "long_seal"
+      ]
+    },
+    {
+      "id": "tray_routing",
+      "title": "Tray Routing",
+      "icon": "layers",
+      "hint": "Closure open. Clear top view of the fibre routing on the tray.",
+      "model": "routingbest.pt",
+      "count_label": "tray_routing",
+      "expected_key": "tray_routing",
+      "required_labels": [
+        "tray_routing"
+      ]
+    }
+  ]
+}
